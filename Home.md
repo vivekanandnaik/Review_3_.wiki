@@ -6,3 +6,7 @@
 
 ## Assign weightages for the stated objectives:
 
+![](https://user-images.githubusercontent.com/47130896/52989319-d3e75480-3428-11e9-886d-9ee36d314741.PNG)
+
+## PUGH Chart
+
