@@ -10,3 +10,13 @@
 
 ## PUGH Chart
 
+![](https://user-images.githubusercontent.com/47130896/52989396-304a7400-3429-11e9-99c9-7de844442dbe.PNG)
+
+The best concept selected is:Design Idea 4.
+
+
+## Justification
+
+
+
+
