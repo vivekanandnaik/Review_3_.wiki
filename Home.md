@@ -9,8 +9,7 @@
 ![](https://user-images.githubusercontent.com/47130896/52989319-d3e75480-3428-11e9-886d-9ee36d314741.PNG)
 
 ## PUGH Chart
-
-![](https://user-images.githubusercontent.com/47130896/52989396-304a7400-3429-11e9-99c9-7de844442dbe.PNG)
+![](https://user-images.githubusercontent.com/47130896/53010885-0020c680-3465-11e9-9343-bdfb265fb76d.PNG)
 
 The best concept selected is:Design Idea 4.
 
