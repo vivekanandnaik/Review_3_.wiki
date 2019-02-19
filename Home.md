@@ -33,7 +33,7 @@ The best concept selected is:Design Idea 4.
 ||Portable|-|-|
 |4|Play high quality of music.|9|Horizontal motion of arm and vertical motion of finger. It can move through the length of the piano.|
 ||User friendly|7|Due to the presence of both arms and fingers it becomes more efficient to move in horizontal and vertical direction.|
-||Support to all types of Operating system (iOS and Android)6|Can be operated using any other device in order to on/off/play/pause the robot.|
+||Support to all types of Operating system (iOS and Android)|6|Can be operated using any other device in order to on/off/play/pause the robot.|
 ||Portable|5|The bot is not much heavy as compared to the others. Can be easily carried without dismantling.|
 
 
