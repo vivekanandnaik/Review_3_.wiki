@@ -14,8 +14,15 @@
 The best concept selected is:Design Idea 4.
 
 
-## Justification
+## Justification 		
+	
 
-
-
+|Design Idea no|Objective|Score given |Justification|
+|--------------|----------|-----------|------------|
+|1|Play high quality of music.|5|Due to the presence of only one arm and one finger, the quality of the music will be less as compared to datum as well as other models.|
+||User friendly.|7|Can be easily operated as there is no difficulties other concepts which involves more than one finger.|
+||Support to all types of Operating system   (iOS and Android)|6|Can be operated using any other device in order to on/off/play/pause the robot.|
+||Portable.|4|The components here are not arranged in the compact box, and every component is separately arranged. Hence it becomes difficult to lift, shift and arranged it.|
+||||||||
+||||||||
 
