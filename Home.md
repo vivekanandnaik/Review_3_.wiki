@@ -67,7 +67,7 @@ Between subsystem 01 and 03 supply of power is needed hence there is energy inte
 | | sub system 02|||
 |--|-------------|---|---|
 | | sub system 01| sub system 03|sub system 04|
-|Energy interaction|No|Yes|No|
+|Energy interaction|No|No|No|
 |Data interaction|No|Yes|Yes|
 |Material interaction|No|No|No|
 |Spatial interaction|No|No|No|
@@ -79,9 +79,9 @@ There is transfer of energy for the process of cleaning and polishing hence ther
 |--|-------------|---|---|
 | | sub system 01| sub system 02|sub system 04|
 |Energy interaction|No|No|No|
-|Data interaction|No|No|Yes|
+|Data interaction|No|Yes|Yes|
 |Material interaction|Yes|No|No|
-|Spatial interaction|Yes|No|No|
+|Spatial interaction|No|No|Yes|
 
 Explanation:Sub system 03:
 There exists material interaction between sub system 03 and 01 since shoe is a material here,there also exists spatial interaction since the dimensions of the shoe is required.After the completion of work,the machine has to indicate that the process is completed hence there is data interaction between sub system 03 and 04.
@@ -89,10 +89,10 @@ There exists material interaction between sub system 03 and 01 since shoe is a m
 | | sub system 04|||
 |--|-------------|---|---|
 | | sub system 01| sub system 02| sub system 03|
-|Energy interaction|No|No|No|
-|Data interaction|No|Yes|Yes|
-|Material interaction|No|No|No|
-|Spatial interaction|No|No|No|
+|Energy interaction|Yes|No|No|
+|Data interaction|No|No|Yes|
+|Material interaction|No|No|Yes|
+|Spatial interaction|No|No|Yes|
 
 Explanation:Sub system 04:
 
