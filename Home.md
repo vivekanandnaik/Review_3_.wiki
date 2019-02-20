@@ -54,10 +54,10 @@ Interaction details
 |        |Subsystem 01|          |           |
 |--------|------------|----------|-----------|   
 |        |subsystem 2|subsystem 3|subsystem 4|
-|Energy interaction| No | Yes  | No |  
-|Data interaction| Yes  | No  | Yes |
-|Material interaction|  Yes  | Yes | No |
-|spatial interaction| No | Yes | No |
+|Energy interaction| Yes |Yes|Yes |  
+|Data interaction| No |Yes| Yes |
+|Material interaction|Yes|No| No |
+|Spatial interaction| No| No | No |
 
 Explanation:Sub system 01
 There is data interaction between subsystem 01 and subsystem 02 as there is passing of the commands for further process.
