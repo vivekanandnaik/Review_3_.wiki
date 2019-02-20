@@ -44,10 +44,10 @@ Identified Subsystems names
 
 |sl. no|Subsystem name  |
 |-----|-----------------|
-|01   |Collecting the shoe|
-|02   |Receiving the commands|
-|03   |Cleaning and polishing the shoe|
-|04   |Indicating the completion of work|
+|01   |Command to On/Off.|
+|02   |Command to shuffle the music|
+|03   |Motion of the finger Vertically|
+|04   |Motion of the arm horizontally|
 
 Interaction details
 
@@ -61,7 +61,8 @@ Interaction details
 
 Explanation:Sub system 01
 There is data interaction between subsystem 01 and subsystem 02 as there is passing of the commands for further process.
-Since there is usage of shoe,there exist material interaction.Between subsystem 01 and 03 supply of power is needed hence there is energy interaction and also there is transfer of liquid polisher for cleaning.Machine indicates the completion of work hence there exist data transaction between system 01 and 04.
+Between subsystem 01 and 03 supply of power is needed hence there is energy interaction .
+
 
 | | sub system 02|||
 |--|-------------|---|---|
