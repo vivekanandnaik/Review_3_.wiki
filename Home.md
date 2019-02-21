@@ -44,56 +44,46 @@ Identified Subsystems names
 
 |sl. no|Subsystem name  |
 |-----|-----------------|
-|01   |Command to On/Off.|
+|01   |Command to On/Off and Pause/Play.|
 |02   |Command to shuffle or repeat the music|
-|03   |Motion of the finger Vertically|
-|04   |Motion of the arm horizontally|
+|03   |Motion of the finger Vertically and arm horizontally.|
+
 
 Interaction details
 
-|        |Subsystem 01|          |           |
-|--------|------------|----------|-----------|   
-|        |subsystem 2|subsystem 3|subsystem 4|
-|Energy interaction| Yes |Yes|Yes |  
-|Data interaction| No |Yes| Yes |
-|Material interaction|Yes|No| No |
-|Spatial interaction| No| No | No |
+|        |Subsystem 01|          |         
+|--------|------------|----------|  
+|        |subsystem 2|subsystem 3|
+|Energy interaction| Yes |Yes| 
+|Data interaction| No |Yes|
+|Material interaction|Yes|No|
+|Spatial interaction| No| No |
 
 Explanation:Sub system 01
 There is data interaction between subsystem 01 and subsystem 02 as there is passing of the commands for further process.i.e to shuffle or repeat.Between subsystem 01 and 03 supply of power is needed to the movement of the finger vertically.Between subsystem 01 and 04 supply of power is needed to the movement of the arm horizontally.
 
 
-| | sub system 02|||
-|--|-------------|---|---|
-| | sub system 01| sub system 03|sub system 04|
-|Energy interaction|No|No|No|
-|Data interaction|No|Yes|Yes|
-|Material interaction|No|No|No|
-|Spatial interaction|No|No|No|
+| | sub system 02||
+|--|-------------|---|
+| | sub system 01| sub system 03|
+|Energy interaction|No|No|
+|Data interaction|No|Yes|
+|Material interaction|No|No|
+|Spatial interaction|No|No|
 
 Explanation:Sub system 02
 There is transfer of energy for the process of .sub system 02 and subsystem 03.Since the commands are passed for the process to start there is data interaction between sub system 02 and 03.When the process is completed the machine indicates the completion of work.Hence there is data interaction between 02 and 04.
 
 | | sub system 03|||
 |--|-------------|---|---|
-| | sub system 01| sub system 02|sub system 04|
-|Energy interaction|No|No|No|
-|Data interaction|No|Yes|Yes|
-|Material interaction|Yes|No|No|
-|Spatial interaction|No|No|Yes|
+| | sub system 01| sub system 02|
+|Energy interaction|No|No|
+|Data interaction|No|Yes|
+|Material interaction|Yes|No|
+|Spatial interaction|No|No|
 
 Explanation:Sub system 03:
 There exists material interaction between sub system 03 and 01 since shoe is a material here,there also exists spatial interaction since the dimensions of the shoe is required.After the completion of work,the machine has to indicate that the process is completed hence there is data interaction between sub system 03 and 04.
-
-| | sub system 04|||
-|--|-------------|---|---|
-| | sub system 01| sub system 02| sub system 03|
-|Energy interaction|Yes|No|No|
-|Data interaction|No|No|Yes|
-|Material interaction|No|No|Yes|
-|Spatial interaction|No|No|Yes|
-
-Explanation:Sub system 04:
 
 
 
