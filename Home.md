@@ -54,13 +54,13 @@ Interaction details
 |        |Subsystem 01|          |         
 |--------|------------|----------|  
 |        |subsystem 2|subsystem 3|
-|Energy interaction| Yes |Yes| 
-|Data interaction| No |Yes|
-|Material interaction|Yes|No|
+|Energy interaction| No |Yes| 
+|Data interaction| No|Yes|
+|Material interaction|No|No|
 |Spatial interaction| No| No |
 
 Explanation:Sub system 01
-There is data interaction between subsystem 01 and subsystem 02 as there is passing of the commands for further process.i.e to shuffle or repeat.Between subsystem 01 and 03 supply of power is needed to the movement of the finger vertically.Between subsystem 01 and 04 supply of power is needed to the movement of the arm horizontally.
+There is energy interaction between the subsystem 1 and subsystem 3, as there is a need of power supply to the motion of the fingers and arms.And no energy interaction between subsystem 1 and subsystem 2.There is  no data interaction between subsystem 01 and subsystem 02,and there is data interaction between subsystem 01 and subsystem 03 as there is passing of the commands for further process.i.e to shuffle or repeat.Between subsystem 01 and 03 supply of power is needed to the movement of the finger vertically,arm horizontally,hence there is no material interaction.There is no spatial interaction.
 
 
 | | sub system 02||
@@ -72,18 +72,19 @@ There is data interaction between subsystem 01 and subsystem 02 as there is pass
 |Spatial interaction|No|No|
 
 Explanation:Sub system 02
-There is transfer of energy for the process of .sub system 02 and subsystem 03.Since the commands are passed for the process to start there is data interaction between sub system 02 and 03.When the process is completed the machine indicates the completion of work.Hence there is data interaction between 02 and 04.
+There is no transfer of energy for the process of .sub system 02 and subsystem 01,Since the commands are passed for the process to start the  is the  data interaction between sub system 01 and 03.There is no material and spatial interaction between subsystem 02 and subsystem 03.
+
 
 | | sub system 03|||
 |--|-------------|---|---|
 | | sub system 01| sub system 02|
-|Energy interaction|No|No|
-|Data interaction|No|Yes|
-|Material interaction|Yes|No|
+|Energy interaction|Yes|No|
+|Data interaction|Yes|Yes|
+|Material interaction|No|Yes|
 |Spatial interaction|No|No|
 
 Explanation:Sub system 03:
-There exists material interaction between sub system 03 and 01 since shoe is a material here,there also exists spatial interaction since the dimensions of the shoe is required.After the completion of work,the machine has to indicate that the process is completed hence there is data interaction between sub system 03 and 04.
+As there is need of power supply to the motion of fingers and arms,there is an energy interaction between subsystem 03 and subsystem 01 and no energy interaction between subsystem 03 and subsystem 02.
 
 
 
