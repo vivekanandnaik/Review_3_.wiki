@@ -45,7 +45,7 @@ Identified Subsystems names
 |sl. no|Subsystem name  |
 |-----|-----------------|
 |01   |Command to On/Off.|
-|02   |Command to shuffle the music|
+|02   |Command to shuffle or repeat the music|
 |03   |Motion of the finger Vertically|
 |04   |Motion of the arm horizontally|
 
@@ -60,8 +60,7 @@ Interaction details
 |Spatial interaction| No| No | No |
 
 Explanation:Sub system 01
-There is data interaction between subsystem 01 and subsystem 02 as there is passing of the commands for further process.
-Between subsystem 01 and 03 supply of power is needed hence there is energy interaction .
+There is data interaction between subsystem 01 and subsystem 02 as there is passing of the commands for further process.i.e to shuffle or repeat.Between subsystem 01 and 03 supply of power is needed to the movement of the finger vertically.Between subsystem 01 and 04 supply of power is needed to the movement of the arm horizontally.
 
 
 | | sub system 02|||
@@ -73,7 +72,7 @@ Between subsystem 01 and 03 supply of power is needed hence there is energy inte
 |Spatial interaction|No|No|No|
 
 Explanation:Sub system 02
-There is transfer of energy for the process of cleaning and polishing hence there exists energy interaction between sub system 02 and subsystem 03.Since the commands are passed for the process to start there is data interaction between sub system 02 and 03.When the process is completed the machine indicates the completion of work.Hence there is data interaction between 02 and 04.
+There is transfer of energy for the process of .sub system 02 and subsystem 03.Since the commands are passed for the process to start there is data interaction between sub system 02 and 03.When the process is completed the machine indicates the completion of work.Hence there is data interaction between 02 and 04.
 
 | | sub system 03|||
 |--|-------------|---|---|
