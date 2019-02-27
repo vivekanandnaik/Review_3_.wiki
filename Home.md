@@ -36,7 +36,7 @@ The best concept selected is:Design Idea 4.
 ||Support to all types of Operating system (iOS and Android)|6|Can be operated using any other device in order to on/off/play/pause the robot.|
 ||Portable|5|The bot is not much heavy as compared to the others. Can be easily carried without dismantling.|
 
-
+### Clustering:
 
 
 
