@@ -20,12 +20,12 @@ The best concept selected is:Design Idea 4.
 |Design Idea no|Objective|Score given |Justification|
 |--------------|----------|-----------|------------|
 |1|Play high quality of music.|5|Due to the presence of only one arm and one finger, the quality of the music will be less as compared to datum as well as other models.|
-||User friendly.|7|Can be easily operated as there is no difficulties other concepts which involves more than one finger.|
-||Support to all types of Operating system (iOS and Android)|6|Can be operated using any other device in order to on/off/play/pause the robot.|
+||User friendly.|7|Can be easily operated by the user because the bot does not involves complexities in operating.|
+||Support to all types of Operating system (iOS and Android)|6|Can be operated using a device in order to on/off/play/pause the robot.|
 ||Portable.|4|The components here are not arranged in the compact box, and every component is separately arranged. Hence it becomes difficult to lift, shift and arranged it.|
-|2|Play high quality of music.|7|Restricted length in horizontal motion of the arm|
+|2|Play high quality of music.|7|Presence of multiple number of fingers.|
 ||User friendly|4|There are only fingers which move in only vertical direction. The whole system moves horizontally along with all the fingers.|
-||Support to all types of Operating system (iOS and Android)|6|Can be operated using any other device in order to on/off/play/pause the robot.|
+||Support to all types of Operating system (iOS and Android)|6|Can be operated using a device in order to on/off/play/pause the robot.|
 ||Portable|3|Heavy to lift and it cannot be shifted easily .In order to do so we need to dismantle all the components and reshuffle it everytime, which is very much difficult.|
 |3|Play high quality of music.|-|-|
 ||User friendly|-|-|
