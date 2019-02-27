@@ -37,6 +37,7 @@ The best concept selected is:Design Idea 4.
 ||Portable|5|The bot is not much heavy as compared to the others. Can be easily carried without dismantling.|
 
 ### Clustering:
+![](https://user-images.githubusercontent.com/47130896/53499088-ae63e600-3acd-11e9-9eeb-a28844b759fe.PNG)
 
 
 
